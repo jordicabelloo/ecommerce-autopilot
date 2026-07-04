@@ -64,7 +64,7 @@ Dile tu contexto y Claude Code construye el sistema entero:
 Clona el repo dentro de tu carpeta de skills de Claude Code:
 
 ```bash
-git clone https://github.com/jordicabelloo/ecommerce-autopilot \
+git clone https://github.com/pryxis-ai/ecommerce-autopilot \
   ~/.claude/skills/ecommerce-autopilot
 ```
 
